@@ -1,0 +1,5 @@
+Какой язык программирования сейчас рекомендован Google для разработки Android-приложений?|Python|Kotlin|HTML|CSS|2
+Как называется файл, в котором регистрируются все Activity приложения?|build.gradle|strings.xml|AndroidManifest.xml|MainActivity.kt|3
+Какой контейнер используется как основной в наших макетах?|ConstraintLayout|ListView|WebView|ScrollBar|1
+Каким классом запускается переход на другой экран?|Bundle|Intent|Toast|Button|2
+В какой папке лежит файл с вопросами викторины?|res/layout|res/values|assets|java|3
